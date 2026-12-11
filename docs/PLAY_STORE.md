@@ -23,7 +23,7 @@ Paquete `com.sanabria.motointercom` · móvil · ficha en [`fastlane/metadata/an
 
 ## Antes de publicar (lo que Play pedirá)
 
-- **Política de privacidad (URL)**: obligatoria. El README ya describe la privacidad.
+- **Política de privacidad (URL)**: https://eduzyrtin.github.io/privacy/motointercom (repo público `Eduzyrtin/privacy`; se pone esta URL en Play Console).
 - **Seguridad de los datos**: sin permiso de internet. La voz va cifrada entre los móviles del grupo y no se graba ni se
   guarda. Se puede declarar «no se recogen datos».
 - **Servicios en primer plano** `microphone` y `connectedDevice` (`IntercomService`): declaración con vídeo corto. Guárdalo

@@ -136,6 +136,8 @@ With **LE Audio** (LC3) the helmet has mic and good music at once, and the app t
 - The **microphone** is used only while you are connected. The **Bluetooth** permissions find and connect to the other phones. **Notifications** keep the connection alive and let you mute from the shade.
 - The helmet you choose is linked as a companion device only so that Android lets the app start the intercom in the background when the helmet turns on, without opening the app.
 
+- The full **[privacy policy](https://eduzyrtin.github.io/privacy/motointercom)** of this app, part of the Sanabria Apps policy.
+
 ## FAQ
 
 <details>
